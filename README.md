@@ -11,10 +11,10 @@ Business lives at **[@Bonham-Technologies](https://github.com/Bonham-Technologie
 - Keeping project memory in Jira/Confluence so no decision dies in a chat window
 
 **Building at Bonham Technologies**
-- [ESCAPESUITE](https://www.escapesuite.io): screen recording and video editing that runs entirely in the browser. Free, Apache-2.0, works airgapped
-- [Coglossa](https://coglossa.com): multi-agent translation, with translators, a reviewer and a judge on different models
-- [Corelata](https://corelata.com): analytic reports from an agent team, every source traceable
-- [Unvarnish](https://unvarnish.com): agentic code review for the AI tools showing up inside companies
+- [ESCAPESUITE](https://escapesuite.tech): screen recording and video editing that runs entirely in the browser. Free, Apache-2.0, works airgapped
+- [Coglossa](https://coglossa.tech): multi-agent translation, with translators, a reviewer and a judge on different models
+- [Corelata](https://corelata.tech): analytic reports from an agent team, every source traceable
+- [Unvarnish](https://unvarnish.tech): agentic code review for the AI tools showing up inside companies
 - Wickmill: agent orchestration you can watch run (in design)
 
 Want one of these on your own hardware, or something new built the same way? [See the fixed-price offers](https://bonham.tech/#offers).
